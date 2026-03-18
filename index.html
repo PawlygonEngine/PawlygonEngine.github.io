@@ -1,0 +1,29 @@
+<!DOCTYPE HTML>
+<html lang="en-US">
+  <head>
+    <base target="_self" href="https://pawlygonengine.github.io/" />
+    
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta http-equiv="refresh" content="0; url=https://github.com/PawlygonEngine/" />
+    <title>Redirecting to the Github</title>
+  </head>
+  <body>
+    <p aria-label="Redirect link to the Github.">
+      <a id="redirect" href="https://github.com/PawlygonEngine/" title="Please click this to go to the Github.">
+        If you are not redirected automatically please continue to the Github by clicking this link.
+      </a>
+    </p>.
+    <script text="text/javascript">
+      if (window.document && window.setTimeout) {
+        window.setTimeout(function() {
+          try {
+            window.document.getElementById('redirect').click();
+          } catch(error) {
+            void error;
+          }
+        }, 5000);
+      }
+    </script>
+  </body>
+</html>
